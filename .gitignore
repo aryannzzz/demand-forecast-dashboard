@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pkl
+data/rossmann_data.csv
+models/saved/
+.env
+.ipynb_checkpoints/
